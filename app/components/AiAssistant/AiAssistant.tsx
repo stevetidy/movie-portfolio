@@ -6,7 +6,7 @@ import ReactMarkdown from 'react-markdown';
 import styles from './AiAssistant.module.scss';
 
 export default function AiAssistant() {
-  const { messages, sendMessage, status } = useChat();
+  const { messages, sendMessage, status, error } = useChat();
   const [input, setInput] = useState('');
   const [isOpen, setIsOpen] = useState(false);
 
@@ -73,6 +73,11 @@ export default function AiAssistant() {
               </div>
             ))}
             {isLoading && <div className={styles.status}>Consulting the archives...</div>}
+            {error && (
+              <div className={styles.error} role="alert">
+                The concierge couldn&apos;t connect. Please try again.
+              </div>
+            )}
           </div>
 
           <form onSubmit={handleFormSubmit} className={styles.form}>
