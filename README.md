@@ -37,7 +37,7 @@ This portfolio project demonstrates server-rendered data fetching, client-side s
 - React Context for shared watchlist state
 - SCSS Modules for component-scoped styling (kebab-case convention)
 - TMDB API integration with cached server-side requests
-- Google Gemini (`gemini-3.8-flash`) integration through the Vercel AI SDK
+- Google Gemini (`gemini-3.5-flash-lite`) integration through the Vercel AI SDK
 - URL-driven search, genre filtering, and pagination
 - Jest and React Testing Library tests for core components
 
